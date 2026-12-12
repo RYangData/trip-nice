@@ -1,0 +1,401 @@
+[
+  {
+    "id": "day-1",
+    "date": "Thu 21 May",
+    "title": "Arrive Nice + Vieux Nice evening",
+    "subtitle": "Land NCE → Novotel airport (WFH) → dinner in the Old Town",
+    "stops": [
+      "stay-novotel-nice-airport",
+      "vieux-nice-old-town-0",
+      "itin-cours-saleya",
+      "le-bistrot-d-antoine-nice-46",
+      "fenocchio-nice-47"
+    ],
+    "iso": "2026-05-21",
+    "suggestions": [
+      {
+        "name": "Opéra de Nice",
+        "kind": "opera",
+        "blurb": "Opera, ballet & symphony — check the May programme.",
+        "lat": 43.6952,
+        "lng": 7.2724,
+        "url": "https://www.opera-nice.org/en/spectacles"
+      },
+      {
+        "name": "Théâtre National de Nice (TNN)",
+        "kind": "theatre",
+        "blurb": "Plays in French; nightly shows. New venue at Anis.",
+        "lat": 43.7022,
+        "lng": 7.2697,
+        "url": "https://www.tnn.fr/saison"
+      },
+      {
+        "name": "Pathé Gare du Sud",
+        "kind": "cinema",
+        "blurb": "Modern multiplex (some films in VO subtitled).",
+        "lat": 43.7088,
+        "lng": 7.2629,
+        "url": "https://www.pathe.fr/cinemas/cinema-pathe-gare-du-sud"
+      },
+      {
+        "name": "Cours Saleya night market",
+        "kind": "market",
+        "blurb": "Tue–Sun evenings: artisans, food stalls, buskers.",
+        "lat": 43.6952,
+        "lng": 7.2762,
+        "url": "https://en.nicetourisme.com/agenda"
+      },
+      {
+        "name": "Place Masséna evening lights",
+        "kind": "walk",
+        "blurb": "Stroll the red-ochre square; the seven illuminated statues are stunning at night.",
+        "lat": 43.6975,
+        "lng": 7.2716,
+        "url": "https://en.nicetourisme.com/place-massena"
+      },
+      {
+        "name": "What's on in Nice (May)",
+        "kind": "agenda",
+        "blurb": "Official events agenda — concerts, festivals, exhibitions.",
+        "lat": 43.7032,
+        "lng": 7.267,
+        "url": "https://en.nicetourisme.com/agenda"
+      }
+    ]
+  },
+  {
+    "id": "day-2",
+    "date": "Fri 22 May",
+    "title": "Move to Cap-d'Ail · Èze sunset",
+    "subtitle": "WFH east base · Jardin d'Èze at golden hour · seafood in Villefranche",
+    "stops": [
+      "stay-airbnb-cap-d-ail",
+      "ze-village-14",
+      "jardin-exotique-d-ze-61",
+      "villefranche-sur-mer-16",
+      "la-m-re-germaine-villefranche-sur-mer-107",
+      "le-plongeoir-nice-40"
+    ],
+    "iso": "2026-05-22",
+    "suggestions": [
+      {
+        "name": "Sentier Le Corbusier (Cap-d'Ail coastal path)",
+        "kind": "walk",
+        "blurb": "Easy 45-min seafront stroll — Plage Mala to Plage Marquet. Sunset side.",
+        "lat": 43.7236,
+        "lng": 7.4083,
+        "url": "https://www.cotedazurfrance.fr/decouvrir/cap-d-ail/sentier-littoral"
+      },
+      {
+        "name": "Sentier Friedrich Nietzsche (Èze hike)",
+        "kind": "hike",
+        "blurb": "Steep 1h climb from Èze-sur-Mer up to Èze village. The path that inspired 'Thus Spoke Zarathustra'.",
+        "lat": 43.7305,
+        "lng": 7.3585,
+        "url": "https://www.eze-tourisme.com/en/le-chemin-de-nietzsche"
+      },
+      {
+        "name": "Jardin Exotique d'Èze (sunset belvedere)",
+        "kind": "lookout",
+        "blurb": "429 m above the sea — best golden-hour view on the Riviera.",
+        "lat": 43.7282,
+        "lng": 7.3618,
+        "url": "https://www.eze-tourisme.com/jardin-exotique-eze"
+      },
+      {
+        "name": "Villefranche-sur-Mer harbour",
+        "kind": "walk",
+        "blurb": "Pastel old-town lanes + Chapelle St-Pierre painted by Cocteau.",
+        "lat": 43.7042,
+        "lng": 7.3119,
+        "url": "https://www.villefranche-sur-mer.fr/decouvrir/"
+      },
+      {
+        "name": "Théâtre Princesse Grace (Monaco)",
+        "kind": "theatre",
+        "blurb": "Plays in French in Monte-Carlo; quick drive east.",
+        "lat": 43.744,
+        "lng": 7.4255,
+        "url": "https://www.tpgmonaco.mc/saison"
+      }
+    ]
+  },
+  {
+    "id": "day-3",
+    "date": "Sat 23 May",
+    "title": "Sat 23 May — Triple village mega-day: St-Paul · Èze · Menton (+ Monaco)",
+    "subtitle": "Cocteau, lemons, Mirazur lunch, Monte-Carlo dinner",
+    "stops": [
+      "saint-paul-de-vence-15",
+      "rue-grande-st-paul",
+      "fontaine-st-paul",
+      "clematis-house-st-paul",
+      "chagall-grave-st-paul",
+      "epicerie-des-artistes-st-paul",
+      "les-remparts-st-paul",
+      "ze-village-14",
+      "eglise-notre-dame-eze",
+      "jardin-exotique-d-ze-61",
+      "nietzsche-path-eze",
+      "plage-d-eze",
+      "old-town-menton-5",
+      "les-rampes-saint-michel-menton",
+      "basilique-saint-michel-archange-menton",
+      "vue-panoramique-de-menton",
+      "plage-des-sablettes-menton",
+      "point-de-vue-du-port-menton",
+      "cimeti-re-du-vieux-ch-teau-menton-34",
+      "mus-e-jean-cocteau-menton-32",
+      "itin-salle-des-mariages",
+      "tutti-frutti-menton",
+      "serre-de-la-madone-menton-64",
+      "val-rahmeh-menton",
+      "jardin-maria-serena-menton",
+      "la-turbie-troph-e-d-auguste-58",
+      "grotte-de-l-observatoire-monaco",
+      "monte-carlo-casino-monaco-3",
+      "caf-de-paris-monte-carlo-49"
+    ],
+    "iso": "2026-05-23",
+    "suggestions": [
+      {
+        "name": "Opéra de Monte-Carlo (Salle Garnier)",
+        "kind": "opera",
+        "blurb": "Garnier-designed jewel-box — opera, ballet & recitals.",
+        "lat": 43.7395,
+        "lng": 7.4288,
+        "url": "https://www.opera.mc/en/programme"
+      },
+      {
+        "name": "Casino de Monte-Carlo",
+        "kind": "casino",
+        "blurb": "Even if you don't gamble — the atrium and gardens are worth the visit (after 14:00).",
+        "lat": 43.7395,
+        "lng": 7.4287,
+        "url": "https://www.casinomontecarlo.com/en"
+      },
+      {
+        "name": "Jardin Serre de la Madone (Menton)",
+        "kind": "garden",
+        "blurb": "Lawrence Johnston's botanical paradise — terraced exotics.",
+        "lat": 43.7796,
+        "lng": 7.4781,
+        "url": "https://www.serredelamadone.com/en/"
+      },
+      {
+        "name": "Cimetière du Vieux-Château (Menton lookout)",
+        "kind": "lookout",
+        "blurb": "Hilltop graveyard with the best panorama over Menton's Old Town and the Italian coast.",
+        "lat": 43.778,
+        "lng": 7.5102,
+        "url": "https://www.menton.fr/Le-Vieux-Cimetiere.html"
+      },
+      {
+        "name": "Promenade Le Corbusier (Cap-Martin)",
+        "kind": "walk",
+        "blurb": "Coastal path past Le Corbusier's Cabanon to Monaco — 1h, easy.",
+        "lat": 43.7544,
+        "lng": 7.4756,
+        "url": "https://www.menton.fr/Sentier-du-Littoral.html"
+      },
+      {
+        "name": "Palais Princier de Monaco",
+        "kind": "culture",
+        "blurb": "State Apartments tour + 11:55 daily Changing of the Guard.",
+        "lat": 43.7314,
+        "lng": 7.4204,
+        "url": "https://www.palais.mc/en/"
+      }
+    ]
+  },
+  {
+    "id": "day-4",
+    "date": "Sun 24 May",
+    "title": "Coast drive: Cap-d'Ail → Saint-Raphaël",
+    "subtitle": "Rothschild villa · Antibes · Biot · Cannes lunch · west base",
+    "stops": [
+      "stay-airbnb-cap-d-ail",
+      "villa-ephrussi-de-rothschild-22",
+      "picasso-museum-antibes-25",
+      "port-vauban-antibes-4",
+      "biot-19",
+      "galimard-perfume-workshop-grasse",
+      "la-croisette-cannes-2",
+      "palais-des-festivals-cannes-30",
+      "stay-airbnb-saint-raphael"
+    ],
+    "iso": "2026-05-24",
+    "suggestions": [
+      {
+        "name": "Phare de la Garoupe (Cap d'Antibes)",
+        "kind": "lookout",
+        "blurb": "Lighthouse atop the Cap — 360° view from Esterel to Italy. 20-min walk up.",
+        "lat": 43.5575,
+        "lng": 7.1378,
+        "url": "https://www.antibesjuanlespins.com/en/discover/phare-de-la-garoupe"
+      },
+      {
+        "name": "Sentier du Littoral du Cap d'Antibes",
+        "kind": "hike",
+        "blurb": "Wild rocky coastal path around the millionaires' peninsula. ~5 km, 2h.",
+        "lat": 43.5524,
+        "lng": 7.1311,
+        "url": "https://www.antibesjuanlespins.com/en/sentier-du-littoral"
+      },
+      {
+        "name": "Verrerie de Biot (glass-blowing)",
+        "kind": "culture",
+        "blurb": "Live demonstrations of the famous bubble-glass technique.",
+        "lat": 43.6286,
+        "lng": 7.0853,
+        "url": "https://www.verreriebiot.com/en/"
+      },
+      {
+        "name": "Musée Picasso (Antibes)",
+        "kind": "museum",
+        "blurb": "In the Château Grimaldi where Picasso worked in 1946.",
+        "lat": 43.5817,
+        "lng": 7.1255,
+        "url": "https://www.antibes-juanlespins.com/culture/musee-picasso"
+      },
+      {
+        "name": "Palais des Festivals (Cannes)",
+        "kind": "culture",
+        "blurb": "Cannes Film Festival ends 23 May 2026 — walk the red-carpet steps.",
+        "lat": 43.5511,
+        "lng": 7.0179,
+        "url": "https://www.palaisdesfestivals.com/en/"
+      },
+      {
+        "name": "Théâtre Croisette (Cannes)",
+        "kind": "theatre",
+        "blurb": "Boulevard de la Croisette — plays, comedies, recitals.",
+        "lat": 43.5475,
+        "lng": 7.0241,
+        "url": "https://www.theatre-croisette.com/programmation"
+      },
+      {
+        "name": "Cineum Cannes",
+        "kind": "cinema",
+        "blurb": "Architect Rudy Ricciotti's striking cinema — 12 screens incl. VO.",
+        "lat": 43.5413,
+        "lng": 7.0024,
+        "url": "https://www.cineum.fr/seances"
+      }
+    ]
+  },
+  {
+    "id": "day-5",
+    "date": "Mon 25 May",
+    "title": "Saint-Tropez & the Golfe",
+    "subtitle": "Port Grimaud canals · Pampelonne lunch · Esterel sunset back",
+    "stops": [
+      "bormes-les-mimosas-21",
+      "port-grimaud-10",
+      "itin-pampelonne-beach",
+      "club-55-pampelonne-50",
+      "vieux-port-saint-tropez-6",
+      "s-n-quier-saint-tropez-51",
+      "la-tarte-trop-zienne-saint-tropez-90",
+      "corniche-de-l-esterel-60"
+    ],
+    "iso": "2026-05-25",
+    "suggestions": [
+      {
+        "name": "Citadelle de Saint-Tropez (lookout)",
+        "kind": "lookout",
+        "blurb": "16th-century fortress on the hill — best view over the Gulf and red-tile roofs.",
+        "lat": 43.2745,
+        "lng": 6.6448,
+        "url": "https://www.saint-tropez.fr/en/discover/citadel"
+      },
+      {
+        "name": "Sentier du Littoral (St-Tropez → Pampelonne)",
+        "kind": "hike",
+        "blurb": "Wild coastal path past Plage des Salins to Pampelonne. ~2.5h one-way.",
+        "lat": 43.2625,
+        "lng": 6.6516,
+        "url": "https://www.saint-tropez.fr/en/sentier-du-littoral"
+      },
+      {
+        "name": "Phare du Cap Camarat (Ramatuelle)",
+        "kind": "lookout",
+        "blurb": "Second-tallest lighthouse in France — 130m cliff above turquoise coves.",
+        "lat": 43.1903,
+        "lng": 6.6849,
+        "url": "https://www.golfe-saint-tropez-information.com/cap-camarat"
+      },
+      {
+        "name": "Place des Lices (pétanque)",
+        "kind": "culture",
+        "blurb": "Plane-tree square where locals play boules at apéro hour.",
+        "lat": 43.2716,
+        "lng": 6.6388,
+        "url": "https://www.saint-tropez.fr/en/discover/place-des-lices"
+      },
+      {
+        "name": "Musée de l'Annonciade",
+        "kind": "museum",
+        "blurb": "Pointillist & Fauvist masterpieces (Signac, Matisse, Bonnard) in a 16th-c chapel.",
+        "lat": 43.2724,
+        "lng": 6.6383,
+        "url": "https://www.saint-tropez.fr/en/musee-annonciade"
+      },
+      {
+        "name": "Port Grimaud canals",
+        "kind": "walk",
+        "blurb": "'Little Venice' — wander the Provençal-style waterways.",
+        "lat": 43.2747,
+        "lng": 6.5803,
+        "url": "https://www.grimaud-provence.com/en/port-grimaud"
+      }
+    ]
+  },
+  {
+    "id": "day-6",
+    "date": "Tue 26 May",
+    "title": "Esterel morning · fly home",
+    "subtitle": "Quick coastal loop · brunch · drive to NCE",
+    "stops": [
+      "stay-airbnb-saint-raphael",
+      "corniche-de-l-esterel-60",
+      "itin-cap-du-dramont",
+      "stay-novotel-nice-airport"
+    ],
+    "iso": "2026-05-26",
+    "suggestions": [
+      {
+        "name": "Pic du Cap Roux (Esterel summit)",
+        "kind": "hike",
+        "blurb": "452 m red-rock peak. ~2h round-trip from Sainte-Baume parking — best summit view of the Esterel.",
+        "lat": 43.4761,
+        "lng": 6.8829,
+        "url": "https://www.esterel-cotedazur.com/en/pic-du-cap-roux"
+      },
+      {
+        "name": "Sémaphore du Dramont (lookout)",
+        "kind": "lookout",
+        "blurb": "WWII landing-site overlook with view of Île d'Or — easy 30-min walk from the parking.",
+        "lat": 43.4248,
+        "lng": 6.8458,
+        "url": "https://www.saintraphael.com/cap-dramont"
+      },
+      {
+        "name": "Sentier du Littoral (Saint-Raphaël)",
+        "kind": "walk",
+        "blurb": "Easy seafront promenade — Plage du Veillat to Boulouris.",
+        "lat": 43.4233,
+        "lng": 6.7672,
+        "url": "https://www.saintraphael.com/sentier-littoral"
+      },
+      {
+        "name": "Plage de l'Île d'Or viewpoint",
+        "kind": "lookout",
+        "blurb": "Tintin's 'Black Island' — orange tower across the bay from Cap Dramont.",
+        "lat": 43.4222,
+        "lng": 6.8439,
+        "url": "https://www.esterel-cotedazur.com/en/ile-d-or"
+      }
+    ]
+  }
+]

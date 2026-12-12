@@ -1,0 +1,27 @@
+# env (keep .env.example)
+.env*
+!.env.example
+# deps and builds
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+# private and tooling
+_private/
+.playwright-mcp/
+.claude/
+.firecrawl/
+screenshots/
+raw/
+*.zip
+.DS_Store
+*.log
